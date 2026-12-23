@@ -1,0 +1,19 @@
+# Сборка и кэш PlatformIO / Arduino
+.pio/
+.pioenvs/
+.piolibdeps/
+build/
+*.bin
+*.elf
+*.map
+
+# Настройки IDE (VS Code / CLion / Arduino)
+.vscode/
+.idea/
+*.code-workspace
+
+# Системные и временные файлы
+.DS_Store
+Thumbs.db
+*.log
+*.bak
